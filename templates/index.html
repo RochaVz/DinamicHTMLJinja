@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello World!</title>
+</head>
+<body>
+    <h1>Hello World!</h1>
+    <h2>Random number: {{ num }}</h2>
+
+<a href="{{ url_for('get_blog', num=3) }}">Go to blog</a>
+</body>
+<footer>
+    <p>Copyright {{ year }}. built by Carlos at the challenge</p>
+</footer>
+</html>
